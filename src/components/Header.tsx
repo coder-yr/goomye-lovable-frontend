@@ -7,17 +7,10 @@ const Header = () => {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center justify-between px-4">
-        {/* Logo */}
-        <div className="flex items-center gap-8">
-          <a href="/" className="flex items-center gap-2">
-            <div className="h-8 w-8 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">S</span>
-            </div>
-            <span className="font-bold text-xl hidden sm:inline">ShopHub</span>
-          </a>
-
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center">
+        {/* Site Name */}
+        <span className="font-bold text-xl hidden sm:inline">Goomye</span>
+        {/* Desktop Navigation */}
+        <nav className="hidden md:flex items-center">
             <MegaMenu />
             <a href="#intro" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
               Intro
@@ -29,7 +22,6 @@ const Header = () => {
               Gadgets
             </a>
           </nav>
-        </div>
 
         {/* Search Bar */}
         <div className="flex-1 max-w-md mx-4 hidden lg:block">
